@@ -1,0 +1,2065 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="wpOceans">
+    <link rel="shortcut icon" type="image/png" href="images/kokan logo.png">
+    <title> AidUs – Charity Nonprofit HTML5 Template</title>
+    <link href="css/themify-icons.css" rel="stylesheet">
+    <link href="css/flaticon_aidus.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/animate.css" rel="stylesheet">
+    <link href="css/owl.carousel.css" rel="stylesheet">
+    <link href="css/owl.theme.css" rel="stylesheet">
+    <link href="css/slick.css" rel="stylesheet">
+    <link href="css/slick-theme.css" rel="stylesheet">
+    <link href="css/swiper.min.css" rel="stylesheet">
+    <link href="css/owl.transitions.css" rel="stylesheet">
+    <link href="css/jquery.fancybox.css" rel="stylesheet">
+    <link href="css/odometer-theme-default.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+
+
+
+<body>
+
+<style>
+
+
+
+/* General Header Styling */
+.header {
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  width: 100%;
+  z-index: 999;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Topbar */
+.topbar {
+  background-color: #362483;
+  padding: 6px 0;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.topbar .contact-info i {
+  margin-right: 10px;
+  color: #ffffff;
+}
+
+.topbar a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Branding Section */
+.branding {
+  display: flex;
+  align-items: center;
+  padding: 0px 20px;
+  background: #fff;
+}
+
+.branding img.logo {
+    height: 90px;
+    margin-left: 315px;
+}
+
+/* Navigation Menu */
+.navmenu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navmenu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navmenu ul li {
+  position: relative;
+}
+
+.navmenu a {
+  padding: 10px 15px;
+  display: block;
+  color: #000;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navmenu a:hover,
+.navmenu li:hover > a {
+  color: #362483;
+}
+
+/* Dropdown */
+.navmenu .dropdown > a::after {
+  content: ' ▾';
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.navmenu .dropdown ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  background: #fff;
+  border: 1px solid #ddd;
+  z-index: 1000;
+}
+
+.navmenu .dropdown:hover > ul {
+  display: block;
+}
+
+.navmenu .dropdown ul li {
+  width: 100%;
+}
+
+.navmenu .dropdown ul ul {
+  left: 100%;
+  top: 0;
+}
+
+.navmenu li img {
+  height: 40px;
+}
+
+
+a.bag img {
+    height: 80px;
+}
+
+
+/* Button */
+.navmenu .btn-primary {
+  background-color: #362483;
+  border: none;
+  padding: 8px 16px;
+  margin-left: 15px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navmenu .btn-primary i {
+  font-size: 16px;
+}
+
+/* Mobile Nav Toggle */
+.mobile-nav-toggle {
+  font-size: 28px;
+  color: #000;
+  cursor: pointer;
+  display: none;
+  margin-left: auto;
+}
+
+
+
+@media (max-width: 991px) {
+  .navmenu {
+    flex-direction: column;
+    align-items: flex-start;
+    background: #fff;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    padding: 20px;
+    z-index: 9999;
+  }
+
+  .navmenu.active {
+    display: flex;
+  }
+}
+
+
+
+
+
+/* Responsive */
+@media (max-width: 991px) {
+  .navmenu {
+    flex-direction: column;
+    align-items: flex-start;
+    background: #fff;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    padding: 20px;
+  }
+
+  .navmenu.active {
+    display: flex;
+  }
+
+  .navmenu ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .navmenu ul li {
+    width: 100%;
+  }
+
+  .navmenu .dropdown ul {
+    position: static;
+    border: none;
+    padding-left: 15px;
+  }
+
+  .mobile-nav-toggle {
+    display: block;
+  }
+
+  .btn-primary {
+    width: 100%;
+    justify-content: center;
+    margin-top: 10px;
+  }
+}
+
+
+.wpo-hero-slider .shape-3, .static-hero .shape-3, .wpo-hero-slider-s2 .shape-3 {
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    z-index: 1;
+    /* animation: leafAniamtion 14s ease-in infinite; */
+}
+
+
+
+</style>
+
+
+
+
+
+
+
+
+
+
+    <!-- start page-wrapper -->
+    <div class="page-wrapper">
+
+        <!-- start preloader -->
+        <div class="preloader" style="display: none;">
+            <div class="vertical-centered-box">
+                <div class="content">
+                    <div class="loader-circle"></div>
+                    <div class="loader-line-mask">
+                        <div class="loader-line"></div>
+                    </div>
+                    <img src="images/preloader.png" alt="">
+                </div>
+            </div>
+        </div>
+        <!-- end preloader -->
+
+        <!-- Start header -->
+
+
+
+        
+  <header id="header" class="header fixed-top">
+
+    <div class="topbar d-flex align-items-center">
+      <div class="container d-flex justify-content-center justify-content-md-between">
+        <div class="contact-info d-flex align-items-center">
+          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:contact@example.com">admin@kokanngo.org </a></i>
+          <i class="bi bi-phone d-flex align-items-center ms-4"><span>+91- 022 4973 7396 </span></i>
+        </div>
+        <!-- <div class="social-links d-none d-md-flex align-items-center">
+          <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+        </div> -->
+      </div>
+    </div><!-- End Top Bar -->
+
+    <div class="branding d-flex align-items-cente">
+     <img class="logo d-flex align-items-center" src="images/kokan logo.png" alt="">
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        
+        <!-- <h1 class="sitename">Impact</h1> -->
+        
+      </a>
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="https://www.kokanngo.org/">Home<br></a></li>
+            <li class="dropdown"><a href="javascript:void(0)">Who We Are</a>
+              <ul style="right: -85px;">
+                <li class="dropdown"><a href="https://www.kokanngo.org/#"><span> About Us</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul>
+                    <li><a href="https://www.kokanngo.org/aboutus">Reach &amp; Presence</a></li>
+                    <li><a href="https://www.kokanngo.org/journey">Journey</a></li>
+                    <li><a href="https://www.kokanngo.org/vision_mission">Vision/Mission</a></li>
+                    <li><a href="https://www.kokanngo.org/board_trustee">Board Of Trustee</a></li>
+                   
+                  </ul>
+                </li>
+                <li><a href="https://www.kokanngo.org/certificates"> Certificates</a></li>
+                <li><a href="https://www.kokanngo.org/recognition"> Recognition</a></li>
+                <li><a href="https://www.kokanngo.org/accreditataion">  Accreditation</a></li>
+                <li><a href="https://www.kokanngo.org/contactus">    Contact Us</a></li>
+              </ul>
+            </li>
+            <li class="dropdown"><a href="javascript:void(0)"><span>Programs
+             
+              <!-- 
+              Village Development Program
+              Medical Support Program
+              WaSH
+              Humanitarian -->
+              </span></a>
+              <ul style="right: -185px;">
+                <li class="dropdown"><a href="https://www.kokanngo.org/education"><span>Education Support Program</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul style="right: -200px;">
+                    <li><a href="https://www.kokanngo.org/gullyschool">Gully School</a></li>
+                    <li><a href="https://www.kokanngo.org/yuva_kiran">Yuva Kiran</a></li>
+                    <li><a href="https://www.kokanngo.org/yuva_kiran">Let’s Recycle</a></li>
+                    <li><a href="https://www.kokanngo.org/dreampaya">Dream Paya</a></li>
+                   
+                  </ul>
+                </li>
+                <li class="dropdown"><a href="https://www.kokanngo.org/Orphanage"><span>Orphanage Support Program</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul style="right: -200px;">
+                    <li><a href="https://www.kokanngo.org/Orphanage">Unicorn</a></li>
+                    <li><a href="https://kokanngo.org/saksham">Saksham</a></li>
+                  </ul>
+                </li>
+                <li><a href="https://kokanngo.org/village_development_program">Village Development Program</a></li>
+                <li class="dropdown"><a href="https://www.kokanngo.org/medical"><span>Medical Support Program</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul style="right: -200px;">
+                    <li class="dropdown"><a href="https://www.kokanngo.org/medical"><span> Medical Classes</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                      <ul style="right: -200px;">
+                        <li><a href="https://www.kokanngo.org/emergency-cases">Emergency Cases</a></li>
+                        <li><a href="https://www.kokanngo.org/successfull-cases">successfull Cases</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="https://www.kokanngo.org/news-event-detail?id=53">1 ₹ clinic</a></li>
+                    <li><a href="https://kokanngo.org/sulochana">Sulochana</a></li>
+                    <li><a href="https://www.kokanngo.org/#">HIV/AIDS</a></li>
+                   
+                  </ul>
+                </li>
+                <li><a href="https://www.kokanngo.org/wash">WaSH Program</a></li>
+                <li class="dropdown"><a href="https://www.kokanngo.org/#"><span>Humanitarian</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul style="right: -200px;">
+                    <li><a href="https://www.kokanngo.org/feed">Feed One Feed All</a></li>
+                    <li class="dropdown"><a href="https://www.kokanngo.org/relief"><span>Relief Program</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                      <ul style="right: -200px;">
+                      <li><a href="https://kokanngo.org/flood_relief">Flood Relief</a></li>
+                      
+                    </ul>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            
+           
+            </li><li class="dropdown"><a href="#">Get Involved</a>
+              <ul style="right: -85px;">
+                <li class="dropdown"><a href="#"><span>Media</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul>
+                    <li><a href="#">News &amp; Events</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown"><a href="#"><span>Join Us </span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul>
+                    <li><a href="#">Career</a></li>
+                    <li><a href="#">Volunteers</a></li>
+                    <li><a href="#">Fellowship</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown"><a href="#"><span>Partners </span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul style="right: -218px;">
+                    <li><a href="#">Implementing Partners</a></li>
+                    <li><a href="#">NGO Partners</a></li>
+                    <li><a href="#">CSR Partners</a></li>
+                  </ul>
+             </li>
+             </ul>
+
+
+            </li><li><a href="https://kokanngo.org/bank_details"> Bank Details</a></li>
+          
+
+            <li><a href="https://www.kokanngo.org/saksham" class="saksham"><img src="images/saksham-header.png"></a></li>
+            <li><a href="https://kokanngo.org/school_kit/" class="bag"><img src="images/school-kit-bag-header.png"></a></li>
+          </ul>
+          <a href="https://www.kokanngo.org/donation">
+              <button class="btn btn-primary" type="submit">Donate Now<i class="bi bi-suit-heart-fill"></i></button>
+           </a>
+          
+         
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+
+        </nav>
+
+      </div>
+
+    </div>
+
+  </header>
+        <!-- end of header -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggleBtn = document.querySelector(".mobile-nav-toggle");
+    const navMenu = document.querySelector(".navmenu");
+
+    toggleBtn.addEventListener("click", function () {
+      navMenu.classList.toggle("active");
+    });
+  });
+</script>
+
+
+
+        <!-- start of wpo-hero-slide-section-->
+       
+        <!-- Static Hero Section Without Slider -->
+<section class="wpo-hero-slider static-hero">
+    <div class="slide-inner slide-bg-image" style="background-image: url('https://wpocean.com/html/tf/aidus-live/assets/images/slider/slide-2.jpg');">
+        <div class="container-fluid">
+            <div class="slide-content">
+                <div class="slide-title">
+                    <span>We are always open for children</span>
+                </div>
+                <div class="slide-sub-title">
+                    <h2>Give support
+                        to <span>poverties</span> &amp; <span class="text">Old</span> non profit Care</h2>
+                </div>
+                <div class="slide-btns">
+                    <a href="https://www.kokanngo.org/donation" class="theme-btn">Donate Now</a>
+                    <!-- <div class="call">
+                        <div class="icon">
+                            <i class="flaticon-phone"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Call Us Now</h3>
+                            <span>+025 757 576 560</span>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Shapes -->
+        <div class="bg-shape">
+            <img src="images/shape-1.svg" alt="">
+        </div>
+        <div class="shape-1">
+            <img src="images/shape-2.svg" alt="">
+        </div>
+        <div class="shape-2">
+            <img src="images/shape-3.svg" alt="">
+        </div>
+        <div class="shape-3">
+            <img src="images/shape-4.png" alt="">
+        </div>
+        <div class="shape-4">
+            <img src="images/shape-5.svg" alt="">
+        </div>
+    </div>
+</section>
+
+<!-- start funfact -->
+        <section class="funfact-section section-padding">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 col-12 wow fadeInLeft" data-wow-delay="0.1s" style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInLeft;">
+                        <div class="content">
+                            <!-- <h2>Hope, Support, and Love for All</h2> -->
+                            <h3>Education</h3>
+                              <p>Education plays a very significant role in the transformation and development of the individual and society. 
+                                Street children’s access to education has been one of the biggest challenges India has faced since independence, 
+                                along with poverty, illiteracy, child labour, caste discrimination, and child marriage. 
+                                Children living on the street are deprived of education and mental development, and in order to survive, 
+                                they pick up rags, assist in shops, hotels, restaurants, and do domestic labour. Since their incomes are low and uncertain,
+                                 the children suffer from malnutrition and poor health.
+  </p><p>                          
+We believe that the provision of basic education and literacy to all is among the most important contributions that can be made to eradicate poverty. 
+Street children‘s lack of access to education is considered a violation of a fundamental human right. Through our educational support programme, 
+we aim to achieve UN Sustainable Development Goal 4, i.e., to provide children with quality and easily accessible education, plus other learning opportunities. 
+It is important that street children are given the opportunity to be educated and are capable enough to stand out in society in the future for themselves and for their families. 
+When they are educated, they can support their families and parents in a more productive way than by begging
+</p>
+                            
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-12 wow fadeInRight" data-wow-delay="0.1s" style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInRight;">
+                        <div class="funfact">
+                            <ul>
+                                <li>
+                                    <div class="count">
+                                        <h3><span class="odometer odometer-auto-theme" data-count="2,208"><div class="odometer-inside"><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span></div></span></h3>
+                                    </div>
+                                     <span>Raise funds every month</span>
+                                </li>
+                                <li>
+                                    <div class="count">
+                                        <h3><span class="odometer odometer-auto-theme" data-count="126"><div class="odometer-inside"><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span><span class="odometer-formatting-mark odometer-radix-mark"></span><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span></div></span></h3>
+                                    </div>
+                                    <span>Raise funds every month</span>
+                                </li>
+                                <li>
+                                    <div class="count">
+                                        <h3><span class="odometer odometer-auto-theme" data-count="4,404"><div class="odometer-inside"><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span></div></span></h3>
+                                    </div>
+                                    <span>We have monthly donor</span>
+                                </li>
+                                <li>
+                                    <div class="count">
+                                        <h3><span class="odometer odometer-auto-theme" data-count="1059"><div class="odometer-inside"><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span></div></span></h3>
+                                    </div>
+                                    <span>Successful campains</span>
+                                </li>
+
+
+                                  <li>
+                                    <div class="count">
+                                        <h3><span class="odometer odometer-auto-theme" data-count="1078"><div class="odometer-inside"><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value"></span></span></span></span></span><span class="odometer-digit"><span class="odometer-digit-spacer"></span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value">                      </span></span></span></span></span></div></span></h3>
+                                    </div>
+                                    <span>We have monthly donor</span>
+                                </li>
+                                <li>
+                                    <div class="count">
+                                        <h3><span class="odometer odometer-auto-theme" data-count="13985"><div class="odometer-inside"><span class="odometer-digit"><span class="odometer-digit-spacer">8</span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value">9</span></span></span></span></span><span class="odometer-digit"><span class="odometer-digit-spacer">8</span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value">5</span></span></span></span></span></div></span></h3>
+                                    </div>
+                                    <span>Successful campains</span>
+                                </li>
+
+                                
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="shape-1">
+                <img src="images/shape1.svg" alt="">
+            </div>
+            <!-- <div class="shape-2">
+                <img class="book" src="images/shape8.svg" alt="">
+            </div> -->
+            <!-- <div class="shape-3">
+                <img src="images/shape3.svg" alt="">
+            </div> -->
+            <div class="shape-4">
+                <img class="abc" src="images/output-onlinegiftools (7).gif" alt="">
+            </div>
+            <div class="shape-5">
+                <img src="images/1509-Photoroom.png" alt="">
+            </div>
+            <div class="shape-6">
+                <img class="schoolbag" src="images/Drawing 2.png" alt="">
+            </div>
+        </section>
+        <!-- end funfact -->
+
+        <!-- start about -->
+   
+        <!-- end about -->
+
+        <!-- start mission vission -->
+        <section class="MV-section">
+            <div class="container-fluid p-0">
+                <div class="row g-0">
+                    <div class="col-xl-4 col-lg-6 col-md-6 col-12">
+                        <div class="card-mv wow fadeInUp" data-wow-delay="0.1s" style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInUp;">
+                            <img src="images/1_2.jpg" alt="">
+                            <div class="icon">
+                                <a href="event-single.html"><i>+</i>
+                                    <div class="shape">
+                                        <svg viewBox="0 0 98 99" fill="none">
+                                            <path d="M0 0H98V99C98 99 61.8947 91.6967 42.5526 55.9918C23.2105 20.2869 0 0 0 0Z" fill="#F74F22"></path>
+                                        </svg>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="text">
+                                <h2><a href="event-single.html">Food &amp; water Charity.</a></h2>
+                                <i class="flaticon-tap"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-lg-6 col-md-6 col-12">
+                        <div class="card-mv wow fadeInUp" data-wow-delay="0.2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+                            <img src="images/2_1.jpg" alt="">
+                            <div class="icon">
+                                <a href="event-single.html"><i>+</i>
+                                    <div class="shape">
+                                        <svg viewBox="0 0 98 99" fill="none">
+                                            <path d="M0 0H98V99C98 99 61.8947 91.6967 42.5526 55.9918C23.2105 20.2869 0 0 0 0Z" fill="#F74F22"></path>
+                                        </svg>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="text">
+                                <h2><a href="event-single.html">Become a volunteer</a></h2>
+                                <i class="flaticon-handshake"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-lg-6 col-md-6 col-12">
+                        <div class="card-mv wow fadeInUp" data-wow-delay="0.1s" style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInUp;">
+                            <img src="images/3_2.jpg" alt="">
+                            <div class="icon">
+                                <a href="event-single.html"><i>+</i>
+                                    <div class="shape">
+                                        <svg viewBox="0 0 98 99" fill="none">
+                                            <path d="M0 0H98V99C98 99 61.8947 91.6967 42.5526 55.9918C23.2105 20.2869 0 0 0 0Z" fill="#F74F22"></path>
+                                        </svg>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="text">
+                                <h2><a href="event-single.html">Send gift for children</a></h2>
+                                <i class="flaticon-gift"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end mission vission -->
+
+
+
+        <style>
+
+.tab-links li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+.tab-link {
+    display: block;
+    padding: 10px 15px;
+    background: #f5f5f5;
+    text-decoration: none;
+    color: #333;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.tab-link.active,
+.tab-link:hover {
+    background: #f74f22;
+    color: #fff;
+}
+/* Container */
+.tab-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+/* Individual tab pane */
+.tab-pane {
+  display: none;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: opacity 0.3s ease;
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+/* Heading */
+.tab-pane h3 {
+  font-size: 1.8rem;
+  color: #333333;
+  margin-bottom: 15px;
+}
+
+/* Image */
+.tab-pane img {
+    width: 60%;
+    max-width: 600px;
+    height: auto;
+    /* margin: 10px 0 20px; */
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+
+p.gully {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: -22px;
+    margin-top: -44px;
+}
+
+
+/* Paragraph */
+.tab-pane p {
+  font-size: 1rem;
+  color: #000;
+  line-height: 1.6;
+  font-family: 'Poppins';
+  /* margin-bottom: 15px; */
+}
+
+/* List */
+.tab-pane ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.tab-pane ul li {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+/* CTA Button */
+.theme-btn {
+  display: inline-block;
+  background-color: #007b5e;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.theme-btn:hover {
+  background-color: #005e45;
+}
+
+
+.service-tab-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.service-left {
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.tab-content {
+  flex: 2 1 600px;
+}
+
+.tab-links {
+  padding: 0;
+  margin: 0;
+}
+
+.tab-links li {
+  list-style: none;
+  margin-bottom: 12px;
+}
+
+.tab-link {
+  display: block;
+  background: #f5f5f5;
+  padding: 12px 18px;
+  text-decoration: none;
+  border-radius: 8px;
+  color: #333;
+  transition: 0.3s ease;
+}
+
+.tab-link:hover,
+.tab-link.active {
+  background: #f74f22;
+  color: #fff;
+}
+
+.tab-pane {
+  display: none;
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .service-tab-row {
+    flex-direction: column;
+  }
+
+.tab-image img {
+    max-width: 754px;
+    width: 140%;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-top: 8px;
+    margin-left: 43px;
+}
+
+
+}
+
+
+
+
+.tab-pane {
+  display: none;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+.tab-inner {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Image on the left */
+.tab-image img {
+  max-width: 754px;
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-top: 14px;
+  margin-left: 20px;
+}
+
+/* Text on the right */
+.tab-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.tab-text h3 {
+  font-size: 35px;
+  color: #000;
+  margin-bottom: 2px;
+  font-weight: 700;
+}
+
+.tab-text p {
+  font-size: 15px;
+  color: #000;
+  line-height: 1.6;
+  margin-bottom: 6px;
+  text-align: justify;
+  word-spacing: -1.5px;
+  font-family: 'Poppins';
+}
+
+.tab-text ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.tab-text ul li {
+  margin-bottom: 8px;
+  color: #000;
+  font-family: 'Poppins';
+}
+
+
+.theme-btn {
+  display: inline-block;
+  background-color: #362483;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.theme-btn:hover {
+  background-color: #ffde00;
+  color: #000;
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .service-tab-row {
+    flex-direction: column;
+  }
+
+
+.tab-image img {
+    max-width: 754px;
+    width: 140%;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-top: 8px;
+    margin-left: 43px;
+}
+
+}
+
+@media (max-width: 576px) {
+
+    .tab-image img {
+        max-width: 754px;
+        width: 104%;
+        border-radius: 10px;
+        object-fit: cover;
+        margin-top: 8px;
+        margin-left: -7px;
+}
+
+    .branding img.logo {
+    height: 90px;
+    margin-left: 0px;
+}
+
+.branding {
+    display: flex;
+    align-items: center;
+    padding: 5px 20px;
+    background: #fff;
+}
+
+.timeline {
+    grid-template-columns: 1fr;
+    padding: 0 15px;
+  }
+
+  .timeline .info {
+    order: -1;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .timeline .info img {
+    margin: 0 auto 15px;
+  }
+
+  .timeline ol {
+    padding: 2rem 0;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .timeline ol li {
+    min-width: 85%;
+    margin: 0 10px;
+  }
+
+  .timeline ol li div {
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+
+  .timeline ol li:nth-child(odd) div,
+  .timeline ol li:nth-child(even) div {
+    top: auto;
+    transform: none;
+    position: relative;
+    margin-top: 20px;
+  }
+
+  .timeline ol li div::before {
+    display: none;
+  }
+
+  .timeline h2 {
+    font-size: 1.5rem;
+  }
+
+  .timeline time {
+    font-size: 1rem;
+  }
+
+  .timeline .arrows {
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .timeline .arrows img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .section h1 {
+    font-size: 1.8rem;
+  }
+
+  .section h2 {
+    font-size: 1rem;
+  }
+
+}
+
+        </style>
+
+
+
+        <!-- start service -->
+        <section class="service-section section-padding">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 col-12">
+                        <div class="section-title">
+                            <span>Together, We Can Change Lives Forever.</span>
+                            <h2>Impactful Program That Truly Make a Difference
+</h2>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <div class="all-Service-btn">
+                            <a href="service.html" class="theme-btn">All Program</a>
+                        </div>
+                    </div>
+                </div>
+             <div class="service-tabs">
+  <div class="service-tab-row">
+    <div class="service-left">
+      <ul class="tab-links">
+        <li><a href="#" class="tab-link active" data-tab="tab1"><i class="flaticon-fund"></i>Gully School</a></li>
+        <li><a href="#" class="tab-link" data-tab="tab2"><i class="flaticon-first-aid-kit"></i>Yuva Kiran</a></li>
+        <li><a href="#" class="tab-link" data-tab="tab3"><i class="flaticon-charity"></i>Lets Recycle</a></li>
+        <li><a href="#" class="tab-link" data-tab="tab4"><i class="flaticon-cardiogram"></i>Dream Paaya</a></li>
+      </ul>
+      <div class="shape"> <!-- SVG stays here --> </div>
+    </div>
+
+    <div class="tab-content">
+       <div id="tab1" class="tab-pane active">
+  <div class="tab-inner">
+    <div class="tab-image">
+      <img src="images/GULLY-SCHOOL-2.png" alt="Gully School">
+    </div>
+    <div class="tab-text">
+      <h3>Gully School</h3>
+      <p>Gully School is an innovative initiative aimed at bringing education to underprivileged children in urban slums. We conduct interactive, informal classes in community spaces.</p>
+      <ul>
+        <li>Free evening classes for slum children</li>
+        <li>Volunteer-led curriculum with storytelling</li>
+        <li>Art, science, and environment-focused activities</li>
+      </ul>
+      
+      
+    </div>
+    <p class="gully">We believe that the provision of basic education and literacy to all is among the most important contributions that can be made to eradicate poverty. Street children‘s lack of access to education is considered a violation of a fundamental human right.</p>
+<a href="https://www.kokanngo.org/gullyschool" class="theme-btn">Learn More</a>  
+</div>
+</div>
+
+
+    <div id="tab2" class="tab-pane">
+  <div class="tab-inner">
+    <div class="tab-image">
+      <img src="images/GULLY-SCHOOL-3.png" alt="Gully School">
+    </div>
+    <div class="tab-text">
+      <h3>Gully School</h3>
+      <p>Gully School is an innovative initiative aimed at bringing education to underprivileged children in urban slums. We conduct interactive, informal classes in community spaces.</p>
+      <ul>
+        <li>Free evening classes for slum children</li>
+        <li>Volunteer-led curriculum with storytelling</li>
+        <li>Art, science, and environment-focused activities</li>
+      </ul>
+      
+      
+    </div>
+    <p class="gully">We believe that the provision of basic education and literacy to all is among the most important contributions that can be made to eradicate poverty. Street children‘s lack of access to education is considered a violation of a fundamental human right.</p>
+<a href="https://www.kokanngo.org/gullyschool" class="theme-btn">Learn More</a>  
+</div>
+</div>
+
+
+   <div id="tab3" class="tab-pane">
+   <div class="tab-inner">
+    <div class="tab-image">
+      <img src="images/GULLY-SCHOOL-2.png" alt="Gully School">
+    </div>
+    <div class="tab-text">
+      <h3>Gully School</h3>
+      <p>Gully School is an innovative initiative aimed at bringing education to underprivileged children in urban slums. We conduct interactive, informal classes in community spaces.</p>
+      <ul>
+        <li>Free evening classes for slum children</li>
+        <li>Volunteer-led curriculum with storytelling</li>
+        <li>Art, science, and environment-focused activities</li>
+      </ul>
+      
+      
+    </div>
+    <p class="gully">We believe that the provision of basic education and literacy to all is among the most important contributions that can be made to eradicate poverty. Street children‘s lack of access to education is considered a violation of a fundamental human right.</p>
+<a href="https://www.kokanngo.org/gullyschool" class="theme-btn">Learn More</a>  
+</div>
+</div>
+
+
+<div id="tab4" class="tab-pane">
+<div class="tab-inner">
+<div class="tab-image">
+<img src="images/GULLY-SCHOOL-3.png" alt="Gully School">
+</div>
+<div class="tab-text">
+      <h3>Gully School</h3>
+      <p>Gully School is an innovative initiative aimed at bringing education to underprivileged children in urban slums. We conduct interactive, informal classes in community spaces.</p>
+      <ul>
+        <li>Free evening classes for slum children</li>
+        <li>Volunteer-led curriculum with storytelling</li>
+        <li>Art, science, and environment-focused activities</li>
+      </ul>
+</div>
+<p class="gully">We believe that the provision of basic education and literacy to all is among the most important contributions that can be made to eradicate poverty. Street children‘s lack of access to education is considered a violation of a fundamental human right.</p>
+<a href="https://www.kokanngo.org/gullyschool" class="theme-btn">Learn More</a>  
+</div>
+</div>
+</div>
+</div>
+</div> 
+</div>
+<div class="shape-1">
+<img src="images/shape-1_1.svg" alt="">
+</div>
+<!-- <div class="shape-2">
+<img src="images/shape-2_1.svg" alt="">
+</div> -->
+</section>
+
+<script>
+document.querySelectorAll('.tab-link').forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        // Remove active class from all links
+        document.querySelectorAll('.tab-link').forEach(el => el.classList.remove('active'));
+
+        // Hide all tab panes
+        document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
+
+        // Activate clicked link and related tab
+        this.classList.add('active');
+        const tabId = this.getAttribute('data-tab');
+        document.getElementById(tabId).classList.add('active');
+    });
+});
+</script>
+
+
+        <!-- end service -->
+
+
+    <section class="about-section section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-12">
+                        <div class="about-image">
+                            <div class="img-1">
+                                <img src="images/about.png" alt="">
+                                <!-- <a href="https://www.youtube.com/embed/VqmFKnHG5q8?si=YcvnY_zzMv21k4iM" class="video-btn" data-type="iframe">
+                                    <i class="flaticon-play"></i>
+                                </a> -->
+                            </div>
+                            <div class="img-2">
+                                <img src="images/about-2.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-12 wow fadeInRight" data-wow-delay="0.1s" style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInRight;">
+                        <div class="about-content">
+                            <h2>Education</h2>
+                            <h3>Helping each other can
+                                make <span>world</span> better</h3>
+                            <p>Education plays a very significant role in the transformation and development of the individual and society. 
+                                Street children’s access to education has been one of the biggest challenges India has faced since independence, along with poverty, illiteracy,
+                                 child labour, caste discrimination, and child marriage. Children living on the street are deprived of education and mental development, 
+                                 and in order to survive, they pick up rags, assist in shops, hotels, restaurants, and do domestic labour. Since their incomes are low and uncertain,
+                                  the children suffer from malnutrition and poor health.</p>
+
+                            
+                            
+                            <div class="about-btn">
+                                <a href="about.html" class="theme-btn">About Us</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="shape-1">
+                <img src="images/shape1.svg" alt="">
+            </div>
+            <div class="shape-2">
+                <img class="book" src="images/shape8.svg" alt="">
+            </div>
+            <!-- <div class="shape-3">
+                <img src="images/shape3.svg" alt="">
+            </div> -->
+            <div class="shape-4">
+                <img src="images/shape4.svg" alt="">
+            </div>
+            <div class="shape-5">
+                <img src="images/1509-Photoroom.png" alt="">
+            </div>
+            <!-- <div class="shape-6">
+                <img src="images/shape6.svg" alt="">
+            </div> -->
+        </section>
+
+
+
+ <style>
+
+.kc-row-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.kc-wrap-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.kc_column {
+  /* background-color: #ffffff; */
+  border-radius: 12px;
+  padding: 20px;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); */
+  flex: 1 1 calc(25% - 20px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kc_column:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.kc_single_image img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 16px;
+}
+
+.kc_title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+  text-align: center;
+  margin-bottom: 9px;
+}
+
+.kc_text_block p {
+  font-size: 15px;
+  color: #000;
+  line-height: 1.6;
+  text-align: center;
+  margin: 0;
+  font-family: 'Poppins';
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+  .kc_column {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+@media (max-width: 600px) {
+  .kc_column {
+    flex: 1 1 100%;
+  }
+
+  .kc_title {
+    font-size: 1.1rem;
+  }
+
+  .kc_text_block p {
+    font-size: 0.9rem;
+  }
+}
+
+
+        </style>
+
+
+               <section class="kc-elm kc-css-288739 kc_row" data-kc-equalheight="true" data-kc-equalheight-align="top">
+  <div class="kc-row-container kc-container">
+    <div class="kc-wrap-columns">
+
+      <div class="kc-elm kc-css-389902 kc_col-sm-3 kc_column">
+        <div class="kc-col-container">
+          <div class="kc-elm kc-css-648752 kc_shortcode kc_single_image">
+            <img src="images/Birth.png" alt="birth">
+          </div>
+          <div class="kc-elm kc-css-595111 kc-title-wrap">
+            <h5 class="kc_title">Birth</h5>
+          </div>
+          <div class="kc-elm kc-css-431361 kc_text_block mb0">
+            <p style="text-align: center;">Ensure awareness of early development milestones among caregivers and provision of early stimulation for children aged 0-3 years.</p>
+          </div>
+        </div>
+      </div>
+      
+      
+      <div class="kc-elm kc-css-133007 kc_col-sm-3 kc_column">
+        <div class="kc-col-container">
+          <div class="kc-elm kc-css-878728 kc_shortcode kc_single_image">
+            <img src="images/Pre-school.png" alt="pre-school">
+          </div>
+          <div class="kc-elm kc-css-87012 kc-title-wrap">
+            <h5 class="kc_title">Entry to Pre-school</h5>
+          </div>
+          <div class="kc-elm kc-css-741262 kc_text_block mb0">
+            <p>Important to ensure enrollment of children in their early years in Anganwadi or pre-school.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Entry to School -->
+      <div class="kc-elm kc-css-848673 kc_col-sm-3 kc_column">
+        <div class="kc-col-container">
+          <div class="kc-elm kc-css-709492 kc_shortcode kc_single_image">
+            <img src="images/Entry-to-School.png" alt="entry to school">
+          </div>
+          <div class="kc-elm kc-css-414800 kc-title-wrap">
+            <h5 class="kc_title">Entry to School</h5>
+          </div>
+          <div class="kc-elm kc-css-607128 kc_text_block mb0">
+            <p style="text-align: center;">It is critical to push the age of entry into Grade 1 at 6 years and ensure that children spend enough years in pre-school in order to be ready for school.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ready to Learn -->
+      <div class="kc-elm kc-css-476888 kc_col-sm-3 kc_column">
+        <div class="kc-col-container">
+          <div class="kc-elm kc-css-865094 kc_shortcode kc_single_image">
+            <img src="images/Ready-to-Learn.png" alt="ready to learn">
+          </div>
+          <div class="kc-elm kc-css-921575 kc-title-wrap">
+            <h5 class="kc_title">Ready to Learn</h5>
+          </div>
+          <div class="kc-elm kc-css-352284 kc_text_block mb0">
+            <p>Ensure Foundational Literacy and Numeracy by Grade 3.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+        <!-- start causes -->
+        
+        <!-- end causes -->
+
+        <!-- start cta -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="content">
+                    <span>Compassion in Action: Join Us Today</span>
+                    <h3>children need your help
+                        by donating today</h3>
+                    <a href="causes-single.html" class="theme-btn">become voluteer</a>
+                </div>
+            </div>
+            <div class="shape">
+                <img src="images/cta-shap.svg" alt="">
+            </div>
+            <div class="shape-1">
+                <img src="images/curved_shape.svg" alt="">
+            </div>
+            <div class="shape-2">
+                <img src="images/arrow1.svg" alt="">
+            </div>
+        </section>
+        <!-- end cta -->
+
+        <!-- start project -->
+        <!-- <section class="project-section section-padding">
+            <div class="container">
+                <div class="section-title">
+                    <span>We are always open for children</span>
+                    <h2>our case study about helping people</h2>
+                </div>
+            </div>
+            <div class="project-slider owl-carousel">
+                <div class="project-card">
+                    <img src="images/1_3.jpg" alt="">
+                    <div class="content">
+                        <h2><a href="project-single.html">Shelter for the Homeless</a></h2>
+                        <span>Child & old care</span>
+                        <div class="icon"><a href="project-single.html"><i class="flaticon-arrow-up"></i></a></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="images/2_5.jpg" alt="">
+                    <div class="content">
+                        <h2><a href="project-single.html">Empowering Through Food</a></h2>
+                        <span>Child & old care</span>
+                        <div class="icon"><a href="project-single.html"><i class="flaticon-arrow-up"></i></a></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="images/3_4.jpg" alt="">
+                    <div class="content">
+                        <h2><a href="project-single.html">old people & Child trouble</a></h2>
+                        <span>Child & old care</span>
+                        <div class="icon"><a href="project-single.html"><i class="flaticon-arrow-up"></i></a></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="images/2_5.jpg" alt="">
+                    <div class="content">
+                        <h2><a href="project-single.html">Clean Water to Rural</a></h2>
+                        <span>Child & old care</span>
+                        <div class="icon"><a href="project-single.html"><i class="flaticon-arrow-up"></i></a></div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+        <!-- end project -->
+
+        <!-- start testimonial -->
+        <!-- end testimonial -->
+
+        <!-- start process -->
+        
+        <!-- end process -->
+
+        <!-- start instagam -->
+        
+        <!-- end instagam -->
+
+        <!-- start blog -->
+    
+
+ <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+
+    img {
+    max-width: 100%;
+}
+
+.leading-relaxed {
+    line-height: 22px;
+    font-size: 15px;
+    text-align: justify;
+    word-spacing: -0.3px;
+}
+
+h4.fi.font-semibold.mb-3 {
+    color: #fff;
+}
+
+h3.sp.text-lg.font-semibold.mb-3 {
+    color: #fff;
+}
+
+.bg-\[\#5c5fff\] {
+    --tw-bg-opacity: 1;
+    background-color: #362483f0;
+}
+
+.text-\[\#5c5fff\] {
+    --tw-text-opacity: 1;
+    color: #362483;
+}
+
+p.para.text-xs.mb-6.leading-relaxed {
+    color: #fff;
+}
+
+@media (min-width: 1536px) {
+    .container {
+        max-width: 1218px;
+    }
+}
+  </style>
+
+
+
+
+    
+
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+.max-w-\[960px\] {
+    max-width: 100%;
+}
+
+.gap-8 {
+    gap: 5rem;
+}
+
+.sponsor {
+    padding: 60px 0;
+}
+
+.text-\[28px\] {
+    font-size: 22px;
+}
+
+.p-8 {
+    padding: 1rem;
+}
+
+.text-\[14px\] {
+    font-size: 24px;
+}
+
+.text-\[12px\] {
+    font-size: 14px;
+}
+
+.bg-\[\#0c9bd9\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(54 36 131);
+}
+
+.text-\[\#0c9bd9\] {
+    --tw-text-opacity: 1;
+    color: rgb(54 36 131);
+}
+
+.bg-\[\#8bcf0f\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(54 36 131);
+}
+
+.text-\[\#8bcf0f\] {
+    --tw-text-opacity: 1;
+    color: rgb(54 36 131);
+} 
+
+
+.bg-\[\#5a7f00\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(54 36 131);
+}
+
+
+.bg-\[\#f9a01b\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(54 36 131);
+}
+
+.bg-\[\#b36f00\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(54 36 131);
+}
+
+
+.text-\[\#f9a01b\] {
+    --tw-text-opacity: 1;
+    color: rgb(54 36 131);
+}
+
+.gap-4 {
+    gap: 0.3rem !important;
+}
+
+.text-\[28px\] {
+    font-size: 26px;
+} 
+
+  </style>
+
+ 
+  <div class="w-[60px] h-[3px] bg-[#1da6d9] rounded mx-auto mb-12">
+  </div>
+  <div class="sponsor">
+     <!-- <h1 class="text-[28px] font-extrabold text-[#0c1e4a] mb-1 text-center">
+   Three Pricing Table Slide
+  </h1> -->
+  <div class="flex flex-col sm:flex-row gap-8 max-w-[960px] w-full justify-center">
+   <!-- Basic Plan -->
+   <div class="relative bg-[#dce7f1] rounded-xl p-8 w-full max-w-[280px] flex flex-col">
+    <div class="absolute left-[-40px] top-[12px] bottom-[12px] bg-[#362483] rounded-tl-xl rounded-bl-xl w-[40px] flex items-center justify-center">
+     <p class="text-white text-[14px] font-semibold rotate-[-90deg] whitespace-nowrap">
+     Sponsor A Child
+     </p>
+    </div>
+    <div class="flex items-center gap-4 mb-6">
+     <p class="text-[#0c9bd9] font-extrabold text-[28px]">
+      15000/-
+     </p>
+     <div class="bg-[#0c9bd9] text-white text-[12px] font-semibold rounded-full px-4 py-2">
+      Donate Now
+     </div>
+    </div>
+    <ul class="text-[12px] text-[#7a7a7a] space-y-3">
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+     Support for Educational Materials
+      </p>
+     </li>
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+      Support for day to day survival
+      </p>
+     </li>
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+       Support for Educational Fees
+      </p>
+     </li>
+    </ul>
+   </div>
+   <!-- Standard Plan -->
+   <div class="relative bg-[#dce7f1] rounded-xl p-8 w-full max-w-[280px] flex flex-col">
+    <div class="absolute left-[-40px] top-[12px] bottom-[12px] bg-[#8bcf0f] rounded-tl-xl rounded-bl-xl w-[40px] flex items-center justify-center">
+     <p class="text-white text-[14px] font-semibold rotate-[-90deg] whitespace-nowrap">
+    Sponsor 2 Children
+     </p>
+    </div>
+    <div class="flex items-center gap-4 mb-6">
+     <p class="text-[#8bcf0f] font-extrabold text-[28px]">
+      30000/-
+     </p>
+     <div class="bg-[#5a7f00] text-white text-[12px] font-semibold rounded-full px-4 py-2">
+      Donate Now
+     </div>
+    </div>
+    <ul class="text-[12px] text-[#7a7a7a] space-y-3">
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+      support for educational materials of 2 children
+      </p>
+     </li>
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+       Support for day to day survival of 2 children
+      </p>
+     </li>
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+       Support for educational fees of 2 children
+      </p>
+     </li>
+    </ul>
+   </div>
+   <!-- Premium Plan -->
+   <div class="relative bg-[#dce7f1] rounded-xl p-8 w-full max-w-[280px] flex flex-col">
+    <div class="absolute left-[-40px] top-[12px] bottom-[12px] bg-[#f9a01b] rounded-tl-xl rounded-bl-xl w-[40px] flex items-center justify-center">
+     <p class="text-white text-[14px] font-semibold rotate-[-90deg] whitespace-nowrap">
+     Sponsor 5 Children
+     </p>
+    </div>
+    <div class="flex items-center gap-4 mb-6">
+     <p class="text-[#f9a01b] font-extrabold text-[28px]">
+      75000/-
+     </p>
+     <div class="bg-[#b36f00] text-white text-[12px] font-semibold rounded-full px-4 py-2">
+      Donate Now
+     </div>
+    </div>
+    <ul class="text-[12px] text-[#7a7a7a] space-y-3">
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+       Sponsor for Educational Materials of 5 Children
+      </p>
+     </li>
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+       Support for day to day survival of 5 children
+      </p>
+     </li>
+     <li class="flex items-start gap-2">
+      <i class="fas fa-angle-right text-[#0c1e4a] mt-[3px]">
+      </i>
+      <p>
+       support for educational fees of 5 children
+      </p>
+     </li>
+    </ul>
+   </div>
+  </div>
+  </div>
+
+
+
+<style>
+
+/* General Footer Styling */
+.main-footer {
+  position: relative;
+  background-color: #362483; /* fallback */
+  color: #ffffff;
+  padding: 60px 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-footer__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.main-footer .container,
+.footer-bottom-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+/* Footer Widgets */
+.footer-widget {
+  margin-bottom: 30px;
+}
+
+.footer-widget__logo img {
+  max-width: 140px;
+  margin-bottom: 15px;
+  margin-left: 8%;
+}
+
+.footer-widget__title {
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #ffffff;
+  /* border-bottom: 1px solid #fff; */
+  padding-bottom: 5px;
+}
+
+.footer-widget__links li {
+  margin-bottom: 15px;
+}
+
+.footer-widget__links li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.footer-widget__links li a:hover {
+  color: #ffffff;
+  /* text-decoration: underline; */
+}
+
+/* Donate Button */
+.careo-btn {
+  display: inline-block;
+  background-color: #ffde00;
+  color: #000;
+  padding: 8px 28px;
+  font-size: 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  margin-top: 0px;
+  transition: background-color 0.3s ease;
+  margin-left: 9%;
+  font-weight: 600;
+}
+
+.careo-btn:hover {
+  background-color: #ffde00;
+  color: #000;
+}
+
+/* Footer Bottom */
+.footer-bottom-wrapper {
+  border-top: 1px solid #fff;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-disclaimer {
+  font-size: 16px;
+  color: #bbb;
+}
+
+.footer-disclaimer a {
+  color: #fff;
+  margin: 0 8px;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.footer-disclaimer a:hover {
+  color: #e63946;
+}
+
+/* Social Icons */
+.footer-widget__social a,
+.footer-disclaimer a i {
+  color: #ffffff;
+  font-size: 19px;
+  margin: 0 -3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  width: 38px;
+  background-color: #252525;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.footer-widget__social a:hover,
+.footer-disclaimer a i:hover {
+  color: #fff;
+  background-color: #444;
+  transform: scale(1.1);
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 767px) {
+  .footer-widget {
+    text-align: center;
+  }
+
+  .footer-widget__logo,
+  .careo-btn {
+    display: block;
+    margin: 0 auto 15px;
+  }
+}
+
+.fa {
+    display: inline-block;
+    font: normal normal normal 14px / 1 FontAwesome;
+}
+
+</style>
+
+
+
+        <!-- end blog -->
+
+<footer class="main-footer background-black">
+    <div class="main-footer__bg background-black" style="background-image: url(images/footer-bg-1-1.jpg);"></div>
+    <!-- /.main-footer__bg -->
+   <!-- /.main-footer__top -->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-xl-3">
+                <div class="footer-widget footer-widget--about">
+                    <a class="footer-widget__logo" href="https://www.kokanngo.org/">
+                        <img class="foot-logo" src="images/kokan%20logo.png" width="223" alt="Kokan Ngo">
+                        </a><a href="https://www.kokanngo.org/donation" class="careo-btn"><span><i class="icofon-heart"></i>Donate Now</span></a>
+                    
+                </div><!-- /.footer-widget -->
+            </div><!-- /.col-md-6 -->
+            <div class="col-md-3 col-xl-3">
+                <div class="footer-widget footer-widget--links">
+                    <h2 class="footer-widget__title">Our Policies</h2><!-- /.footer-widget__title -->
+                    <ul class="list-unstyled footer-widget__links">
+                        <li><a href="donate-right.html">Privacy Policy</a></li>
+                        <li><a href="donate-right.html">Terms & Condition</a></li>
+                        <li><a href="events-list.html">Refund & Cancellation</a></li>
+                        <li><a href="events-list.html">Disclaimer</a></li>
+                        <li><a href="events-list.html">Donor Privacy Policy</a></li>
+                    </ul><!-- /.list-unstyled footer-widget__links -->
+                </div><!-- /.footer-widget -->
+            </div><!-- /.col-md-6 -->
+            <div class="col-md-3 col-xl-3">
+                <div class="footer-widget footer-widget--links-two">
+                    <h2 class="footer-widget__title">Quick Link</h2><!-- /.footer-widget__title -->
+                    <ul class="list-unstyled footer-widget__links">
+                        <li><a href="about.html">Unicorn</a></li>
+                        <li><a href="blog-list.html">Blog</a></li>
+                        <li><a href="events-list.html">Swar Kokan</a></li>
+                        <li><a href="contact.html">Annual Report</a></li>
+                        <li><a href="login.html">13 Year Of Social Impact</a></li>
+                    </ul><!-- /.list-unstyled footer-widget__links -->
+                </div><!-- /.footer-widget -->
+            </div><!-- /.col-md-6 -->
+            <div class="col-md-3 col-xl-3">
+                <div class="footer-widget footer-widget--link-two">
+                    <h2 class="footer-widget__title">Our Campaigns</h2><!-- /.footer-widget__title -->
+                    <ul class="list-unstyled footer-widget__links">
+                        <li><a href="about.html">PADyatra</a></li>
+                        <li><a href="blog-list.html">Feed One Feed All</a></li>
+                        <li><a href="events-list.html">Access To Justice</a></li>
+                    </ul><!-- /.list-unstyled footer-widget__links -->
+                </div><!-- /.footer-widget -->
+            </div>
+            <!-- <div class="col-md-6 col-xl-3 wow fadeInUp animated" data-wow-delay="250ms" style="visibility: visible; animation-delay: 250ms; animation-name: fadeInUp;">
+                <div class="footer-widget footer-widget--contact">
+                    <h2 class="footer-widget__title">Contact Info</h2>/.footer-widget__title
+                    <ul class="list-unstyled footer-widget__info">
+                        <li style="--accent-color: #ffa415;">
+                            <span class="footer-widget__info__icon"><i class="icofont-clock-time"></i></span>
+                            Open Hours of Government: Mon - Fri: 8.00 am. - 6.00 pm.
+                        </li>
+                        <li style="--accent-color: #ff5528;">
+                            <span class="footer-widget__info__icon"><i class="icofont-location-pin"></i></span>
+                            13/A, Miranda Halim City .
+                        </li>
+                        <li style="--accent-color: #8139e7;">
+                            <span class="footer-widget__info__icon"><i class="icofont-email"></i></span>
+                            <a href="mailto:needhelp@company.com">needhelp@company.com</a>
+                        </li>
+                    </ul>/.list-unstyled
+                    <div class="footer-widget__social">
+                        <a href="https://facebook.com" style="--accent-color: #ffa415;">
+                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                            <span class="sr-only">Facebook</span>
+                        </a>
+                        <a href="https://twitter.com" style="--accent-color: #fc5528;">
+                            <i class="fab fa-twitter" aria-hidden="true"></i>
+                            <span class="sr-only">Twitter</span>
+                        </a>
+                        <a href="https://pinterest.com" style="--accent-color: #8139e7;">
+                            <i class="fab fa-pinterest-p" aria-hidden="true"></i>
+                            <span class="sr-only">Pinterest</span>
+                        </a>
+                        <a href="https://instagram.com" style="--accent-color: #44c895;">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                            <span class="sr-only">Instagram</span>
+                        </a>
+                    </div>/.footer-widget__social
+                </div>/.footer-widget
+            </div>/.col-md-6
+        </div>/.row
+    </div>/.container -->
+    <!-- <div class="main-footer__bottom wow fadeInUp animated" data-wow-delay="300ms" style="visibility: visible; animation-delay: 300ms; animation-name: fadeInUp;">
+        <div class="container">
+            <div class="main-footer__bottom__inner">
+                <p class="main-footer__copyright">
+                    © Copyright <span class="dynamic-year">2025</span> Kokan NGO. All Rights Reserve.
+                </p>
+            </div>/.main-footer__inner
+        </div>/.container
+       
+    </div>/.main-footer__bottom -->
+    <div class="col-xl-12">
+        <div class="footer-bottom-wrapper">
+          <div class="footer-bottom-block">
+            <span class="footer-disclaimer">
+              <span>© Copyright 2025 Kokan NGO. All Rights Reserve.</span>
+              <a href="/privacy-policy/" target="_blank">Our Policy</a>
+              <a href="https://www.youtube.com/@kokanNgoIndia" target="_blank"><i class="fa fa-youtube-play" style="font-size:24px"></i></a>
+              <a href="https://www.instagram.com/kokan_ngo" target="_blank"><i class="fa fa-instagram"></i></a>
+              <a href="https://www.facebook.com/Kokanngo.org/" target="_blank"><i class="fa fa-facebook"></i></a>
+              <a href="https://linkedin.com/company/kokanngoindia" target="_blank"><i class="fa fa-linkedin"></i></a>
+            </span>
+          </div>
+          <div class="clear"></div>
+        </div>
+
+
+      </div>
+    <!-- <span class="social-icon" >  
+    <a href="https://www.youtube.com/c/CRYChildRightsandYou" target="_blank"><i class='fab fa-youtube' style='font-size:22px;color:rgb(255, 255, 255)'></i></a>
+    <a href="https://www.youtube.com/c/CRYChildRightsandYou" target="_blank"><i class='fab fa-instagram' style='font-size:22px;color:rgb(255, 255, 255) '></i></a>
+    <a href="https://www.facebook.com/CRYINDIA/" target="_blank"><i class="fa fa-facebook-square" style="font-size:22px;color:rgb(255, 255, 255)"></i></a>
+    <a href="https://www.linkedin.com/company/cry" target="_blank"><i class='fab fa-linkedin-in' style='font-size:22px;color:rgb(255, 255, 255)'></i></a></span> -->
+
+</div>
+</div>
+</footer>
+        <!-- end footer -->
+
+    </div>
+    <!-- end of page-wrapper -->
+
+    <!-- All JavaScript files
+    ================================================== -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- Plugins for this template -->
+    <script src="js/modernizr.custom.js"></script>
+    <script src="js/jquery.dlmenu.js"></script>
+    <script src="js/jquery-plugin-collection.js"></script>
+    <!-- Custom script for this template -->
+   <a href="#" class="back-to-top" style="display: inline;">
+  <i class="ti-arrow-up"></i>
+</a>
+<script src="js/script.js"></script>
+<script>
+document.querySelector('.back-to-top').addEventListener('click', function(e) {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+
+
+</body>
+</html>
